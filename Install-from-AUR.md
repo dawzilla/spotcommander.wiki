@@ -6,6 +6,7 @@ Install and configure required packages
     Install Spotify and SpotCommander - skip if already done
 
     Enable PHP as described in the Apache HTTP Server article on the Arch wiki
+    https://wiki.archlinux.org/index.php/Apache_HTTP_Server#PHP
 
     Enable required PHP modules. As root, open the file /etc/php/php.ini and make sure these are uncommented:
 
@@ -53,6 +54,7 @@ Try it
     You should now be able to control Spotify by going to: http://your.computers.ip.address.or.hostname/spotcommander/
     To find your current IP address, run this command: ip addr. Your computer should have a fixed IP address. The best way to do this is to configure it in your router's configuration, or if you are an expert you know what to do
     Android users should download the Android app, which can find your computer automatically and offers many extra features
+    https://play.google.com/store/apps/details?id=net.olejon.spotcommander
 
 Configuration
 
