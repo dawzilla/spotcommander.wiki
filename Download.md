@@ -3,6 +3,7 @@ Download
 VERSION 13.4 (June 27th, 2017)
 
     Click here to download and install SpotCommander
+    https://www.olejon.net/code/spotcommander/files/spotcommander-latest.deb
 
 BEFORE UPGRADING:
 
